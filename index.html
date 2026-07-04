@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salt &amp; Ember — Kitchen &amp; Bar | Hamilton, ON</title>
+    <meta name="description" content="Wood-fired plates, local ingredients, and craft cocktails on James Street North. View the menu and reserve your table online.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://images.pexels.com">
+    <link rel="preload" as="image" href="https://images.pexels.com/photos/14590691/pexels-photo-14590691.jpeg?auto=compress&cs=tinysrgb&w=1600">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Salt & Ember",
+      "servesCuisine": "Canadian",
+      "priceRange": "$$",
+      "telephone": "+1-905-555-3627",
+      "email": "hello@saltandember.ca",
+      "address": { "@type": "PostalAddress", "streetAddress": "214 James St N", "addressLocality": "Hamilton", "addressRegion": "ON", "postalCode": "L8R 2L3", "addressCountry": "CA" },
+      "acceptsReservations": "True"
+    }
+    </script>
+</head>
+<body>
+    <!-- ===== Header / Nav ===== -->
+    <header class="site-header" id="top">
+        <div class="wrap nav">
+            <a href="#top" class="brand">
+                <svg class="brand-mark" aria-hidden="true" viewBox="0 0 100 100" width="20" height="20"><path d="M50 8 C56 24 74 34 74 58 A24 24 0 0 1 26 58 C26 44 36 37 41 26 C44 34 50 37 52 33 C48 26 48 16 50 8 Z M50 52 C46 58 40 61 40 70 A10 10 0 0 0 60 70 C60 63 54 58 50 52 Z" fill="currentColor" fill-rule="evenodd"/></svg>
+                <span class="brand-name">Salt &amp; Ember</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+            <nav class="nav-links" id="navLinks" aria-label="Primary">
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#about">Our Story</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#visit">Visit</a>
+                <a href="#reservations" class="nav-cta">Reserve a Table</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg" id="heroBg"></div>
+        <div class="wrap hero-inner">
+            <p class="eyebrow">James Street North · Hamilton, Ontario</p>
+            <h1>Wood-Fired Plates, Local Ingredients</h1>
+            <p class="lede">A neighbourhood kitchen &amp; bar built around a wood-burning oven, Ontario farms, and drinks worth staying for.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#reservations">Reserve a Table</a>
+                <a class="btn btn-ghost" href="#menu">See the Menu</a>
+            </div>
+            <p class="hero-hours">Open Tue–Sun · Dinner from 5 PM · Sunday brunch 10 AM – 2 PM</p>
+        </div>
+    </section>
+
+    <!-- ===== Menu ===== -->
+    <section id="menu" class="section">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>The Menu</h2>
+                <p>Seasonal, local, and cooked over fire — filter by what suits you</p>
+            </div>
+            <div class="menu-tabs" id="menuTabs" role="tablist" aria-label="Menu categories"></div>
+            <div class="menu-chips" id="menuChips" aria-label="Dietary filters"></div>
+            <div class="menu-grid" id="menuGrid"></div>
+            <p class="menu-empty" id="menuEmpty" hidden>Nothing in this category matches that filter — try another.</p>
+            <p class="menu-legend"><span>V — Vegetarian</span><span>VG — Vegan</span><span>GF — Gluten-free</span><span>🌶 — Spicy</span></p>
+        </div>
+    </section>
+
+    <!-- ===== Gallery ===== -->
+    <section id="gallery" class="section section-dark">
+        <div class="wrap">
+            <div class="section-head light">
+                <h2>From the Pass</h2>
+                <p>Plates, pours, and the room</p>
+            </div>
+            <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+    </section>
+
+    <!-- ===== About / Our Story ===== -->
+    <section id="about" class="section">
+        <div class="wrap about-grid">
+            <div class="about-photo">
+                <img id="chefPhoto" alt="Chef Julien Moreau" loading="lazy">
+            </div>
+            <div class="about-copy">
+                <p class="eyebrow">Our Story</p>
+                <h2>Fire, Farms &amp; Neighbours</h2>
+                <p>Salt &amp; Ember opened its doors on James North with one idea: keep it simple, cook it over fire, and buy it close to home. Chef Julien Moreau builds the menu around what Ontario farms bring in each season — so the board changes, but the wood-fired heart of it never does.</p>
+                <p>Whether it's date night, a birthday, or a Tuesday that needs rescuing, there's a seat at our table for you.</p>
+                <div class="about-stats">
+                    <div class="stat"><strong>12</strong><span>Local farms &amp; suppliers</span></div>
+                    <div class="stat"><strong>60</strong><span>Seats in the dining room</span></div>
+                    <div class="stat"><strong>900°</strong><span>Degrees in the oven</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Reviews ===== -->
+    <section id="reviews" class="section section-dark">
+        <div class="wrap">
+            <div class="section-head light">
+                <h2>What Guests Say</h2>
+            </div>
+            <div class="reviews-grid" id="reviewsGrid"></div>
+        </div>
+    </section>
+
+    <!-- ===== Reservations ===== -->
+    <section id="reservations" class="section section-tint">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>Reserve a Table</h2>
+                <p>Tell us when — we'll confirm your reservation by email.</p>
+            </div>
+            <form id="reservationForm" class="reservation-form">
+                <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="party">Party Size</label>
+                        <select id="party" name="party" required>
+                            <option value="">— Guests —</option>
+                            <option value="1">1 guest</option>
+                            <option value="2">2 guests</option>
+                            <option value="3">3 guests</option>
+                            <option value="4">4 guests</option>
+                            <option value="5">5 guests</option>
+                            <option value="6">6 guests</option>
+                            <option value="7">7 guests</option>
+                            <option value="8">8 guests</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Time</label>
+                        <select id="time" name="time" required>
+                            <option value="">— Time —</option>
+                            <option value="5:00 PM">5:00 PM</option>
+                            <option value="5:30 PM">5:30 PM</option>
+                            <option value="6:00 PM">6:00 PM</option>
+                            <option value="6:30 PM">6:30 PM</option>
+                            <option value="7:00 PM">7:00 PM</option>
+                            <option value="7:30 PM">7:30 PM</option>
+                            <option value="8:00 PM">8:00 PM</option>
+                            <option value="8:30 PM">8:30 PM</option>
+                            <option value="9:00 PM">9:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="occasion">Occasion (optional)</label>
+                    <select id="occasion" name="occasion">
+                        <option value="">— Just dinner —</option>
+                        <option value="Birthday">Birthday</option>
+                        <option value="Anniversary">Anniversary</option>
+                        <option value="Date night">Date night</option>
+                        <option value="Business dinner">Business dinner</option>
+                        <option value="Celebration">Celebration</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Notes (optional)</label>
+                    <textarea id="notes" name="notes" rows="3" placeholder="Allergies, seating requests, anything we should know?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Request Reservation</button>
+                <p id="reserveNote" class="form-note">For parties of 9 or more, please call (905) 555-3627.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== Visit / Hours / Map ===== -->
+    <section id="visit" class="section section-dark">
+        <div class="wrap">
+            <div class="section-head light">
+                <h2>Come Find Us</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>Hours</h3>
+                    <p>
+                        Mon: Closed<br>
+                        Tue–Thu: 5 PM – 10 PM<br>
+                        Fri–Sat: 5 PM – 11 PM<br>
+                        Sun: 10 AM – 2 PM · 5 PM – 9 PM
+                    </p>
+                </div>
+                <div class="contact-card">
+                    <h3>Location</h3>
+                    <p>
+                        214 James St N<br>
+                        Hamilton, ON<br>
+                        L8R 2L3
+                    </p>
+                </div>
+                <div class="contact-card">
+                    <h3>Contact</h3>
+                    <p>
+                        <strong>Phone:</strong> (905) 555-3627<br>
+                        <strong>Email:</strong> hello@saltandember.ca<br>
+                        <strong>Instagram:</strong> @saltandember
+                    </p>
+                </div>
+            </div>
+            <div class="map-embed">
+                <div class="map-fallback" aria-hidden="true">
+                    <p><strong>Salt &amp; Ember</strong><br>214 James St N, Hamilton, ON</p>
+                    <a class="btn btn-ghost" href="https://www.google.com/maps?q=214+James+St+N,+Hamilton,+ON" target="_blank" rel="noopener">Open in Google Maps</a>
+                </div>
+                <iframe src="https://www.google.com/maps?q=214+James+St+N,+Hamilton,+ON&output=embed" title="Map to Salt &amp; Ember, 214 James St N, Hamilton" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer-content">
+                <p>&copy; 2026 Salt &amp; Ember Kitchen &amp; Bar. All rights reserved.</p>
+                <p class="footer-credits">
+                    Built with <strong>PowerStudio</strong> Frameworks •
+                    Photos via <a href="https://pexels.com" target="_blank" rel="noopener">Pexels</a> •
+                    Forms via <a href="https://web3forms.com" target="_blank" rel="noopener">Web3Forms</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== Lightbox ===== -->
+    <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">✕</button>
+        <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="Previous photo">❮</button>
+        <img id="lightboxImg" alt="">
+        <button class="lightbox-arrow lightbox-next" id="lightboxNext" aria-label="Next photo">❯</button>
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+
+    <!-- ===== Toast ===== -->
+    <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
