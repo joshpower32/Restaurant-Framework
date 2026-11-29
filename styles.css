@@ -242,3 +242,18 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
     .gallery-grid { grid-template-columns: 1fr; }
     .about-stats { gap: 22px; }
 }
+
+/* ===== Design polish ===== */
+:root { --font-head: "Cormorant Garamond", Georgia, serif; --font-body: "Karla", system-ui, sans-serif; }
+h1, h2, h3, h4 { font-weight: 600; }
+.hero h1 { font-size: clamp(2.8rem, 8vw, 5rem); line-height: 1.02; }
+h2 { font-size: clamp(2.1rem, 5vw, 2.8rem); }
+
+/* Finishing details */
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+::selection { background: var(--brand); color: var(--bg); }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+.btn { letter-spacing: .01em; }
+@media (prefers-reduced-motion: reduce) { .btn:hover { transform: none; } }
+.section-head h2 { font-size: clamp(2.2rem, 5vw, 2.9rem); }
