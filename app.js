@@ -7,9 +7,9 @@ const CONFIG = {
   heroBgQuery: "restaurant interior warm",
   chefQuery: "chef portrait kitchen",
   web3formsKey: "YOUR_WEB3FORMS_ACCESS_KEY",
-  ownerEmail: "hello@saltandember.ca",
+  ownerEmail: "hello@saltandember.example",
   businessName: "Salt & Ember",
-  phone: "(905) 555-3627",
+  phone: "(905) 555-0127",
 };
 
 /* ---------- Menu (edit this to change the menu — no HTML needed) ----------
@@ -204,6 +204,11 @@ async function submitReservation(formData) {
   if (formData.get("botcheck")) return; // honeypot
 
   if (!CONFIG.web3formsKey || CONFIG.web3formsKey === KEY_PLACEHOLDER) {
+    // Demo sites use .example addresses: confirm on screen instead of opening an email app
+    if (/\.example$/.test(CONFIG.ownerEmail)) {
+      toast("Demo only: nothing was sent. On a live site, this goes to the business.");
+      return;
+    }
     const subject = encodeURIComponent(`Reservation request — ${formData.get("name") || ""} · party of ${formData.get("party") || "?"}`);
     const body = encodeURIComponent([...formData.entries()].filter(([k]) => k !== "botcheck").map(([k, v]) => `${k}: ${v}`).join("\n"));
     window.location.href = `mailto:${CONFIG.ownerEmail}?subject=${subject}&body=${body}`;
