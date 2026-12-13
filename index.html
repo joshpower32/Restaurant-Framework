@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,9 +8,7 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="preconnect" href="https://images.pexels.com">
     <link rel="preload" as="image" href="https://images.pexels.com/photos/14590691/pexels-photo-14590691.jpeg?auto=compress&cs=tinysrgb&w=1600">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Karla:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fonts.css">
     <link rel="stylesheet" href="styles.css">
     <script type="application/ld+json">
     {
@@ -25,8 +23,10 @@
       "acceptsReservations": "True"
     }
     </script>
+    <link rel="stylesheet" href="consent.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
     <!-- ===== Header / Nav ===== -->
     <header class="site-header" id="top">
         <div class="wrap nav">
@@ -45,6 +45,8 @@
             </nav>
         </div>
     </header>
+
+    <main id="main" tabindex="-1">
 
     <!-- ===== Hero ===== -->
     <section class="hero" id="hero">
@@ -124,7 +126,7 @@
                 <h2>Reserve a Table</h2>
                 <p>Tell us when — we'll confirm your reservation by email.</p>
             </div>
-            <form id="reservationForm" class="reservation-form">
+            <form id="reservationForm" class="reservation-form" data-consent-purpose="confirm and manage my reservation" data-consent-marketing>
                 <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
                 <div class="form-row">
                     <div class="form-group">
@@ -230,14 +232,12 @@
                 </div>
             </div>
             <div class="map-embed">
-                <div class="map-fallback" aria-hidden="true">
-                    <p><strong>Salt &amp; Ember</strong><br>214 James St N, Hamilton, ON</p>
-                    <a class="btn btn-ghost" href="https://www.google.com/maps?q=214+James+St+N,+Hamilton,+ON" target="_blank" rel="noopener">Open in Google Maps</a>
-                </div>
-                <iframe src="https://www.google.com/maps?q=214+James+St+N,+Hamilton,+ON&output=embed" title="Map to Salt &amp; Ember, 214 James St N, Hamilton" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                <div class="ps-map"><div class="cc-embed" data-consent="functional" data-embed-src="https://www.google.com/maps?q=214+James+St+N,+Hamilton,+ON&output=embed" data-embed-name="the map" data-embed-title="Map to Salt &amp; Ember, 214 James St N, Hamilton" data-fallback-href="https://www.google.com/maps/search/?api=1&amp;query=214+James+St+N,+Hamilton,+ON" data-fallback-text="Open in Google Maps"></div></div>
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- ===== Footer ===== -->
     <footer class="footer">
@@ -251,10 +251,12 @@
                 </p>
             </div>
         </div>
+    
+        <nav class="ps-legal" aria-label="Legal"><div class="wrap"><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="cookies.html">Cookies</a></li><li><a href="booking-policy.html">Reservations</a></li><li><a href="accessibility.html">Accessibility</a></li><li><button type="button" data-cc-open>Cookie settings</button></li></ul></div></nav>
     </footer>
 
     <!-- ===== Lightbox ===== -->
-    <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer" data-ps-dialog>
         <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">✕</button>
         <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="Previous photo">❮</button>
         <img id="lightboxImg" alt="">
@@ -266,5 +268,9 @@
     <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
 
     <script src="app.js"></script>
+    <script src="consent-config.js"></script>
+    <script src="consent.js"></script>
+    <script src="form-consent.js"></script>
+    <script src="dialog-a11y.js"></script>
 </body>
 </html>
